@@ -1,0 +1,97 @@
+﻿// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		C9BF1457A230477F9A07F3D5 /* Organaizer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Organaizer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8362BC3BBD974BA38DC851E9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		570166F724AD4D178144FDD2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		64F9F204F24E4E8FA49DA5AC /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B900131C368C4406A7A9198A /* OrganaizerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrganaizerApp.swift; sourceTree = "<group>"; };
+		98D1E3914C894BB7BF21556D /* DataModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataModels.swift; sourceTree = "<group>"; };
+		8EFB63332D6048C7B795771D /* Enums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Enums.swift; sourceTree = "<group>"; };
+		6BC608DED1484FA0BEAED0FF /* AppPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPreferences.swift; sourceTree = "<group>"; };
+		DC9933087B2B481590BEA163 /* ExchangeRateService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExchangeRateService.swift; sourceTree = "<group>"; };
+		E6839814427049D4B656217E /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		E2E05BDA063947869263D7BE /* TaskRollover.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskRollover.swift; sourceTree = "<group>"; };
+		66DF910A7DCF4347BAE0A247 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		BA60899E77C34122837E4B86 /* DateHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateHelpers.swift; sourceTree = "<group>"; };
+		D58F036120604EA093F37549 /* MoneyHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoneyHelpers.swift; sourceTree = "<group>"; };
+		C7CA63A1AAFB491782ACCED6 /* ReminderHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderHelpers.swift; sourceTree = "<group>"; };
+		52F65BEE9C144FB2BB6D9277 /* DayStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayStore.swift; sourceTree = "<group>"; };
+		83AABC204AAF4E92A1783780 /* HabitsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitsStore.swift; sourceTree = "<group>"; };
+		8A7A96C534C849DCA3B6713D /* MoneyStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoneyStore.swift; sourceTree = "<group>"; };
+		5AD192765F56417FA59ED543 /* RemindersStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemindersStore.swift; sourceTree = "<group>"; };
+		EEB5C5EBD6C84047AC3A3E4E /* DayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayView.swift; sourceTree = "<group>"; };
+		979253539D434820B7C4A21F /* HabitsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitsView.swift; sourceTree = "<group>"; };
+		CE1FC3B49B76446E91766F16 /* MoneyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoneyView.swift; sourceTree = "<group>"; };
+		E713BE4BEBCF4900ABFC4704 /* RemindersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemindersView.swift; sourceTree = "<group>"; };
+		E6A55FAD6B814DD19E937433 /* SharedComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedComponents.swift; sourceTree = "<group>"; };
+		0C666163CFBD4E5D8F38EE28 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64F9F204F24E4E8FA49DA5AC /* ContentView.swift */; };
+		022744BC6C4D4D2EBC7D8DFD /* OrganaizerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B900131C368C4406A7A9198A /* OrganaizerApp.swift */; };
+		91CF9A157B70413988E07EC9 /* DataModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98D1E3914C894BB7BF21556D /* DataModels.swift */; };
+		A21C4289957B4868AEA1347C /* Enums.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EFB63332D6048C7B795771D /* Enums.swift */; };
+		704C81962FE340F0805BC5D0 /* AppPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BC608DED1484FA0BEAED0FF /* AppPreferences.swift */; };
+		CFF2B73779714D039E237D56 /* ExchangeRateService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC9933087B2B481590BEA163 /* ExchangeRateService.swift */; };
+		EE7384B9BBB44AE8847CB57F /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6839814427049D4B656217E /* NotificationService.swift */; };
+		BEB792F97AEB481484476189 /* TaskRollover.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2E05BDA063947869263D7BE /* TaskRollover.swift */; };
+		5FCBBC0CFA1B4F9B92788516 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66DF910A7DCF4347BAE0A247 /* AppTheme.swift */; };
+		DE657B8895704B249482E826 /* DateHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA60899E77C34122837E4B86 /* DateHelpers.swift */; };
+		2738604FB1534EE19837D4D8 /* MoneyHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = D58F036120604EA093F37549 /* MoneyHelpers.swift */; };
+		AC2B30767D1448CA826D3124 /* ReminderHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7CA63A1AAFB491782ACCED6 /* ReminderHelpers.swift */; };
+		EB93BBD08BDB4C09B7ED088F /* DayStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52F65BEE9C144FB2BB6D9277 /* DayStore.swift */; };
+		967EBEB9C49D4C04817766DC /* HabitsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83AABC204AAF4E92A1783780 /* HabitsStore.swift */; };
+		1E0931B5F83145598CC93072 /* MoneyStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A7A96C534C849DCA3B6713D /* MoneyStore.swift */; };
+		BFDB591B92024614BE4B6ED2 /* RemindersStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AD192765F56417FA59ED543 /* RemindersStore.swift */; };
+		5B7AC29485044F5F8F73C7FF /* DayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEB5C5EBD6C84047AC3A3E4E /* DayView.swift */; };
+		3397CE4E3A4445D58ECB8D85 /* HabitsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 979253539D434820B7C4A21F /* HabitsView.swift */; };
+		A545AB0DC45645A1BD61FA15 /* MoneyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE1FC3B49B76446E91766F16 /* MoneyView.swift */; };
+		A0D7D6F57D2A43288666E44F /* RemindersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E713BE4BEBCF4900ABFC4704 /* RemindersView.swift */; };
+		5EF55C4EF05A4862AAEBCC3B /* SharedComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6A55FAD6B814DD19E937433 /* SharedComponents.swift */; };
+		342690647F7740C49A774668 /* Assets in Resources */ = {isa = PBXBuildFile; fileRef = 570166F724AD4D178144FDD2 /* Assets.xcassets */; };
+		A585343DCCF54B589302AA95 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (
+			0C666163CFBD4E5D8F38EE28 /* ContentView.swift in Sources */,
+			022744BC6C4D4D2EBC7D8DFD /* OrganaizerApp.swift in Sources */,
+			91CF9A157B70413988E07EC9 /* DataModels.swift in Sources */,
+			A21C4289957B4868AEA1347C /* Enums.swift in Sources */,
+			704C81962FE340F0805BC5D0 /* AppPreferences.swift in Sources */,
+			CFF2B73779714D039E237D56 /* ExchangeRateService.swift in Sources */,
+			EE7384B9BBB44AE8847CB57F /* NotificationService.swift in Sources */,
+			BEB792F97AEB481484476189 /* TaskRollover.swift in Sources */,
+			5FCBBC0CFA1B4F9B92788516 /* AppTheme.swift in Sources */,
+			DE657B8895704B249482E826 /* DateHelpers.swift in Sources */,
+			2738604FB1534EE19837D4D8 /* MoneyHelpers.swift in Sources */,
+			AC2B30767D1448CA826D3124 /* ReminderHelpers.swift in Sources */,
+			EB93BBD08BDB4C09B7ED088F /* DayStore.swift in Sources */,
+			967EBEB9C49D4C04817766DC /* HabitsStore.swift in Sources */,
+			1E0931B5F83145598CC93072 /* MoneyStore.swift in Sources */,
+			BFDB591B92024614BE4B6ED2 /* RemindersStore.swift in Sources */,
+			5B7AC29485044F5F8F73C7FF /* DayView.swift in Sources */,
+			3397CE4E3A4445D58ECB8D85 /* HabitsView.swift in Sources */,
+			A545AB0DC45645A1BD61FA15 /* MoneyView.swift in Sources */,
+			A0D7D6F57D2A43288666E44F /* RemindersView.swift in Sources */,
+			5EF55C4EF05A4862AAEBCC3B /* SharedComponents.swift in Sources */,
+		); runOnlyForDeploymentPostprocessing = 0; };
+		8270B0695B0E42778926984B /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (342690647F7740C49A774668 /* Assets */); runOnlyForDeploymentPostprocessing = 0; };
+		1CD9AC04E6F94C53A93842B2 /* Organaizer */ = {isa = PBXNativeTarget; buildConfigurationList = CD2104890D124B5BA736239E; buildPhases = (A585343DCCF54B589302AA95, 8270B0695B0E42778926984B); buildRules = (); dependencies = (); name = Organaizer; productName = Organaizer; productReference = C9BF1457A230477F9A07F3D5; productType = "com.apple.product-type.application"; };
+		7312595EFA784DE7803D5A1C /* Project */ = {isa = PBXProject; attributes = {LastSwiftUpdateCheck = 1500; LastUpgradeCheck = 1500;}; buildConfigurationList = 4369F73D5F994814AB860277; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base); mainGroup = B4BFAC5194494C6CBD3E1E10; productRefGroup = 8745C357BD2D4A889B73D21F; projectDirPath = ""; projectRoot = ""; targets = (1CD9AC04E6F94C53A93842B2); };
+		87B345B0B8234C9DB665317A /* Theme */ = {isa = PBXGroup; children = (66DF910A7DCF4347BAE0A247); path = Theme; sourceTree = "<group>"; };
+		D03C3D9F311C45958F99E922 /* Models */ = {isa = PBXGroup; children = (98D1E3914C894BB7BF21556D, 8EFB63332D6048C7B795771D); path = Models; sourceTree = "<group>"; };
+		36869943ACF7443F8418B43E /* Utils */ = {isa = PBXGroup; children = (BA60899E77C34122837E4B86, D58F036120604EA093F37549, C7CA63A1AAFB491782ACCED6); path = Utils; sourceTree = "<group>"; };
+		8F97514AD9FB4B658536AA33 /* Services */ = {isa = PBXGroup; children = (6BC608DED1484FA0BEAED0FF, DC9933087B2B481590BEA163, E6839814427049D4B656217E, E2E05BDA063947869263D7BE); path = Services; sourceTree = "<group>"; };
+		13E74C451FAD44A7AA709156 /* ViewModels */ = {isa = PBXGroup; children = (52F65BEE9C144FB2BB6D9277, 83AABC204AAF4E92A1783780, 8A7A96C534C849DCA3B6713D, 5AD192765F56417FA59ED543); path = ViewModels; sourceTree = "<group>"; };
+		68E885C79FF04647BFCAB4C9 /* Views */ = {isa = PBXGroup; children = (EEB5C5EBD6C84047AC3A3E4E, 979253539D434820B7C4A21F, CE1FC3B49B76446E91766F16, E713BE4BEBCF4900ABFC4704, E6A55FAD6B814DD19E937433); path = Views; sourceTree = "<group>"; };
+		D9C5FB89620B4624B13F0519 /* Organaizer */ = {isa = PBXGroup; children = (64F9F204F24E4E8FA49DA5AC, B900131C368C4406A7A9198A, 87B345B0B8234C9DB665317A, D03C3D9F311C45958F99E922, 36869943ACF7443F8418B43E, 8F97514AD9FB4B658536AA33, 13E74C451FAD44A7AA709156, 68E885C79FF04647BFCAB4C9, 8362BC3BBD974BA38DC851E9, 570166F724AD4D178144FDD2); path = Organaizer; sourceTree = "<group>"; };
+		8745C357BD2D4A889B73D21F /* Products */ = {isa = PBXGroup; children = (C9BF1457A230477F9A07F3D5); name = Products; sourceTree = "<group>"; };
+		B4BFAC5194494C6CBD3E1E10 = {isa = PBXGroup; children = (D9C5FB89620B4624B13F0519, 8745C357BD2D4A889B73D21F); sourceTree = "<group>"; };
+		A111990651CD4A979C828C47 = {isa = XCBuildConfiguration; buildSettings = {IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; DEBUG_INFORMATION_FORMAT = dwarf;}; name = Debug; };
+		B8A678E0914E437783630298 = {isa = XCBuildConfiguration; buildSettings = {IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; DEBUG_INFORMATION_FORMAT = dwarf;}; name = Release; };
+		C323C4D8B86D4205847097E8 = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 8; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = Organaizer/Info.plist; INFOPLIST_KEY_CFBundleDisplayName = Organaizer; INFOPLIST_KEY_NSUserNotificationsUsageDescription = "Reminders for tasks and events"; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; MARKETING_VERSION = 2.6; PRODUCT_BUNDLE_IDENTIFIER = com.organaizer.app; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; TARGETED_DEVICE_FAMILY = "1,2";}; name = Debug; };
+		12C12136CB5A4689AFEDABF0 = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 8; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = Organaizer/Info.plist; INFOPLIST_KEY_CFBundleDisplayName = Organaizer; INFOPLIST_KEY_NSUserNotificationsUsageDescription = "Reminders for tasks and events"; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; MARKETING_VERSION = 2.6; PRODUCT_BUNDLE_IDENTIFIER = com.organaizer.app; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; TARGETED_DEVICE_FAMILY = "1,2";}; name = Release; };
+		4369F73D5F994814AB860277 = {isa = XCConfigurationList; buildConfigurations = (A111990651CD4A979C828C47, B8A678E0914E437783630298); defaultConfigurationName = Release;};
+		CD2104890D124B5BA736239E = {isa = XCConfigurationList; buildConfigurations = (C323C4D8B86D4205847097E8, 12C12136CB5A4689AFEDABF0); defaultConfigurationName = Release;};
+	};
+	rootObject = 7312595EFA784DE7803D5A1C /* Project */;
+}
+
